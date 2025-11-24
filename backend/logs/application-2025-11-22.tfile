@@ -1,0 +1,21 @@
+{"Timestamp":"2025-11-22T04:02:23.762Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:02:23.766Z","Level":"ERROR","Message":"Mongo connection error The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.","Properties":{}}
+{"Timestamp":"2025-11-22T04:03:11.844Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:03:11.849Z","Level":"ERROR","Message":"Mongo connection error The `uri` parameter to `openUri()` must be a string, got \"undefined\". Make sure the first parameter to `mongoose.connect()` or `mongoose.createConnection()` is a string.","Properties":{}}
+{"Timestamp":"2025-11-22T04:05:27.013Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:05:27.016Z","Level":"ERROR","Message":"Mongo connection error options usenewurlparser, useunifiedtopology are not supported","Properties":{}}
+{"Timestamp":"2025-11-22T04:12:46.901Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:12:46.904Z","Level":"ERROR","Message":"Mongo connection error options usenewurlparser, useunifiedtopology are not supported","Properties":{}}
+{"Timestamp":"2025-11-22T04:14:19.074Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:14:19.077Z","Level":"ERROR","Message":"Mongo connection error options usenewurlparser, useunifiedtopology are not supported","Properties":{}}
+{"Timestamp":"2025-11-22T04:17:11.376Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:17:12.210Z","Level":"INFO","Message":"Mongo connected","Properties":{}}
+{"Timestamp":"2025-11-22T04:17:56.099Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:17:56.542Z","Level":"INFO","Message":"Mongo connected","Properties":{}}
+{"Timestamp":"2025-11-22T04:27:03.939Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:27:04.481Z","Level":"INFO","Message":"Mongo connected","Properties":{}}
+{"Timestamp":"2025-11-22T04:28:50.600Z","Level":"INFO","Message":"Server listening on 4000","Properties":{}}
+{"Timestamp":"2025-11-22T04:28:51.199Z","Level":"INFO","Message":"Mongo connected","Properties":{}}
+{"Timestamp":"2025-11-22T06:25:05.221Z","Level":"INFO","Message":"Dashboard Overview Fetched","Properties":{"vendorId":"64f2a8b3c4e5a6b7c8d9e012","overview":{"vendorId":"64f2a8b3c4e5a6b7c8d9e012","totalDrivers":0,"totalVehicles":0,"pendingDocuments":0,"expiringDocs":0,"activeDrivers":0,"inactiveDrivers":0,"activeVehicles":0,"inactiveVehicles":0}}}
+{"Timestamp":"2025-11-22T10:07:31.853Z","Level":"INFO","Message":"Dashboard Overview Fetched","Properties":{"vendorId":"64f2a8b3c4e5a6b7c8d9e012","overview":{"vendorId":"64f2a8b3c4e5a6b7c8d9e012","totalDrivers":0,"totalVehicles":0,"pendingDocuments":0,"expiringDocs":0,"activeDrivers":0,"inactiveDrivers":0,"activeVehicles":0,"inactiveVehicles":0}}}
+{"Timestamp":"2025-11-22T10:10:07.173Z","Level":"INFO","Message":"Dashboard Overview Fetched","Properties":{"vendorId":"64f2a8b3c4e5a6b7c8d9e012","overview":{"vendorId":"64f2a8b3c4e5a6b7c8d9e012","totalDrivers":0,"totalVehicles":0,"pendingDocuments":0,"expiringDocs":0,"activeDrivers":0,"inactiveDrivers":0,"activeVehicles":0,"inactiveVehicles":0}}}

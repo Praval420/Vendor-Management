@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+COMMIT_MSG_FILE=$1
+./node_modules/.bin/commitlint -E GIT_PARAMS -e "$COMMIT_MSG_FILE"
+RESULT=$?
+if [ $RESULT -ne 0 ]; then
+  echo "✖ Commit message does not follow Conventional Commits (https://www.conventionalcommits.org/)."
+  exit $RESULT
+fi
+exit 0
